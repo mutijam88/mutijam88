@@ -14,7 +14,20 @@ Building Software. Solving Problems.
 </p>
 
 ---
+## Professional Portfolio
 
+My professional portfolio is now live.
+
+Explore my software projects, technical skills, professional services and career opportunities.
+
+- [Visit My Professional Website](https://james-the-programmer.netlify.app)
+- [View My Professional CV](https://james-the-programmer.netlify.app/cv)
+- [Download My CV (PDF)](https://james-the-programmer.netlify.app/documents/James-the-Programmer-CV.pdf)
+- [Explore EduTrack Uganda](https://github.com/mutijam88/edutrack-uganda-showcase)
+
+Available for remote employment, freelance projects and international technical partnerships.
+
+---
 ## About Me
 
 I am an independent software developer based in Uganda, focused on building scalable, secure and practical software solutions for businesses and institutions.
